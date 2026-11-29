@@ -1,0 +1,36 @@
+# ---- Secrets / credentials ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# ---- Node ----
+node_modules/
+ui/node_modules/
+ui/build/
+
+# ---- Large model weights (exceed GitHub's 100 MB limit) ----
+models/**/*.safetensors
+models/**/*.bin
+models/**/*.pt
+
+# ---- Datasets & scraped social media data ----
+data/raw/
+data/processed/
+data/outputs/
+data/labeled/
+News_Dataset/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

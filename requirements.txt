@@ -1,0 +1,8 @@
+pandas
+numpy
+requests
+scikit-learn
+xgboost
+nltk
+neo4j
+python-dotenv
